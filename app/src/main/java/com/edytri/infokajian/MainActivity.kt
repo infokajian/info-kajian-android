@@ -1,4 +1,4 @@
-﻿package com.edytri.infokajian
+package com.edytri.infokajian
 
 import android.content.Intent
 import android.net.Uri
