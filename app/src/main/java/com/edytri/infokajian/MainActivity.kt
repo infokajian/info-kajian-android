@@ -57,7 +57,7 @@ class MainActivity : ComponentActivity() {
             ): Boolean {
                 val url = request?.url ?: return false
                 val host = url.host ?: ""
-                return if (host.endsWith("streamlit.app")) {
+                return if (host == "infokajian.github.io") {
                     false
                 } else {
                     try {
@@ -81,7 +81,7 @@ class MainActivity : ComponentActivity() {
         })
 
         if (savedInstanceState == null) {
-            webView.loadUrl("https://info-kajian.streamlit.app")
+            webView.loadUrl("https://infokajian.github.io/info-kajian/")
         } else {
             webView.restoreState(savedInstanceState)
         }
